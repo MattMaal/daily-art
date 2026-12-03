@@ -1,0 +1,56 @@
+{
+  "12-04": [
+    {
+      "domaine": "musique",
+      "type": "album",
+      "annee": 1964,
+      "oeuvre": "Beatles for Sale",
+      "auteur": "The Beatles",
+      "source": "https://fr.wikipedia.org/wiki/Beatles_for_Sale"
+    },
+    {
+      "domaine": "cinéma",
+      "type": "film",
+      "annee": 1968,
+      "oeuvre": "Quand les aigles attaquent",
+      "auteur": "Brian G. Hutton",
+      "source": "https://fr.wikipedia.org/wiki/Quand_les_aigles_attaquent"
+    }
+  ],
+  "12-05": [
+    {
+      "domaine": "musique",
+      "type": "symphonie",
+      "annee": 1830,
+      "oeuvre": "Symphonie fantastique",
+      "auteur": "Hector Berlioz",
+      "source": "https://fr.wikipedia.org/wiki/Symphonie_fantastique"
+    },
+    {
+      "domaine": "cinéma",
+      "type": "film",
+      "annee": 1973,
+      "oeuvre": "Serpico",
+      "auteur": "Sidney Lumet",
+      "source": "https://fr.wikipedia.org/wiki/Serpico"
+    }
+  ],
+  "12-06": [
+    {
+      "domaine": "musique",
+      "type": "oratorio",
+      "annee": 1846,
+      "oeuvre": "La Damnation de Faust",
+      "auteur": "Hector Berlioz",
+      "source": "https://fr.wikipedia.org/wiki/La_Damnation_de_Faust"
+    },
+    {
+      "domaine": "cinéma",
+      "type": "film",
+      "annee": 1972,
+      "oeuvre": "Le Grand Blond avec une chaussure noire",
+      "auteur": "Yves Robert",
+      "source": "https://fr.wikipedia.org/wiki/Le_Grand_Blond_avec_une_chaussure_noire"
+    }
+  ]
+}
