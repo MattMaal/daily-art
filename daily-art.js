@@ -2,6 +2,11 @@
 // Daily Art — widget Scriptable pour l'écran verrouillé de l'iPhone
 // Affiche un fait d'histoire de l'art (peinture, musique, cinéma)
 // lié à la date du jour. Les faits sont lus en ligne dans facts.json.
+//
+// Paramètre du widget (ligne « Parameter » dans les réglages du widget) :
+//   "1"   → affiche le 1er fait du jour (la peinture s'il y en a une)
+//   "2"   → affiche le 2e fait ; s'il y en a 3, alterne entre le 2e et le 3e
+//   vide  → alterne entre tous les faits du jour
 // =====================================================================
 
 // ---------- Réglages ----------
@@ -26,7 +31,8 @@ function cleDuJour(date) {
   return mois + "-" + jour;
 }
 
-const cle = DATE_TEST ?? cleDuJour(new Date());
+const maintenant = new Date();
+const cle = DATE_TEST ?? cleDuJour(maintenant);
 
 // ---------- 2. Télécharger les faits ----------
 
@@ -40,7 +46,29 @@ try {
   messageErreur = "Pas de connexion";
 }
 
-// ---------- 3. Construire le widget ----------
+// ---------- 3. Choisir le fait à afficher ----------
+
+// Le paramètre saisi dans les réglages du widget ("1", "2" ou rien)
+const position = (args.widgetParameter ?? "").trim();
+
+// Liste des faits parmi lesquels ce widget peut choisir
+let candidats;
+if (position === "1") {
+  candidats = faitsDuJour.slice(0, 1); // seulement le 1er
+} else if (position === "2") {
+  candidats = faitsDuJour.slice(1);    // le 2e et, s'il existe, le 3e
+} else {
+  candidats = faitsDuJour;             // tous
+}
+
+// Alternance selon l'heure : on garde le reste de la division (opérateur %)
+// Ex. avec 2 candidats : heures paires → 1er, heures impaires → 2e
+let fait = null;
+if (candidats.length > 0) {
+  fait = candidats[maintenant.getHours() % candidats.length];
+}
+
+// ---------- 4. Construire le widget ----------
 
 const widget = new ListWidget();
 
@@ -48,10 +76,12 @@ if (messageErreur) {
   widget.addText(messageErreur);
 } else if (faitsDuJour.length === 0) {
   widget.addText("Daily Art : aucun fait aujourd'hui");
+} else if (fait === null) {
+  // Widget « 2 » un jour où il n'y a qu'un seul fait
+  const ligne = widget.addText("Daily Art : un seul fait aujourd'hui");
+  ligne.font = Font.systemFont(11);
+  ligne.textOpacity = 0.7;
 } else {
-  // Pour l'instant, on affiche toujours le premier fait du jour
-  const fait = faitsDuJour[0];
-
   // Ligne 1 : la date complète, en gras (ex. « 5 décembre 1830 »)
   const [mois, jour] = cle.split("-");
   const texteDate = Number(jour) + " " + MOIS[Number(mois)] + " " + fait.annee;
@@ -79,12 +109,14 @@ if (messageErreur) {
   texteType.textOpacity = 0.7; // un peu plus discret
 }
 
-// Demander à iOS de rafraîchir le widget après minuit (iOS décide du moment exact)
-const demainMinuit = new Date();
-demainMinuit.setHours(24, 0, 0, 0);
-widget.refreshAfterDate = demainMinuit;
+// Demander à iOS de rafraîchir au début de l'heure suivante
+// (pour l'alternance, et pour changer de jour après minuit).
+// iOS décide du moment exact : cela peut arriver un peu plus tard.
+const heureSuivante = new Date(maintenant);
+heureSuivante.setHours(maintenant.getHours() + 1, 0, 0, 0);
+widget.refreshAfterDate = heureSuivante;
 
-// ---------- 4. Afficher ----------
+// ---------- 5. Afficher ----------
 
 if (config.runsInAccessoryWidget || config.runsInWidget) {
   // Lancé depuis l'écran verrouillé (ou d'accueil) : on donne le widget à iOS
