@@ -1,56 +1,295 @@
 {
-  "12-04": [
-    {
-      "domaine": "musique",
-      "type": "album",
-      "annee": 1964,
-      "oeuvre": "Beatles for Sale",
-      "auteur": "The Beatles",
-      "source": "https://fr.wikipedia.org/wiki/Beatles_for_Sale"
-    },
-    {
-      "domaine": "cinéma",
-      "type": "film",
-      "annee": 1968,
-      "oeuvre": "Quand les aigles attaquent",
-      "auteur": "Brian G. Hutton",
-      "source": "https://fr.wikipedia.org/wiki/Quand_les_aigles_attaquent"
-    }
-  ],
-  "12-05": [
-    {
-      "domaine": "musique",
-      "type": "symphonie",
-      "annee": 1830,
-      "oeuvre": "Symphonie fantastique",
-      "auteur": "Hector Berlioz",
-      "source": "https://fr.wikipedia.org/wiki/Symphonie_fantastique"
-    },
-    {
-      "domaine": "cinéma",
-      "type": "film",
-      "annee": 1973,
-      "oeuvre": "Serpico",
-      "auteur": "Sidney Lumet",
-      "source": "https://fr.wikipedia.org/wiki/Serpico"
-    }
-  ],
-  "12-06": [
-    {
-      "domaine": "musique",
-      "type": "oratorio",
-      "annee": 1846,
-      "oeuvre": "La Damnation de Faust",
-      "auteur": "Hector Berlioz",
-      "source": "https://fr.wikipedia.org/wiki/La_Damnation_de_Faust"
-    },
-    {
-      "domaine": "cinéma",
-      "type": "film",
-      "annee": 1972,
-      "oeuvre": "Le Grand Blond avec une chaussure noire",
-      "auteur": "Yves Robert",
-      "source": "https://fr.wikipedia.org/wiki/Le_Grand_Blond_avec_une_chaussure_noire"
-    }
-  ]
+    "12-04":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1816,
+                      "oeuvre":  "Otello",
+                      "auteur":  "Gioachino Rossini",
+                      "source":  "https://fr.wikipedia.org/wiki/Otello_(Rossini)",
+                      "art":  null
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1968,
+                      "oeuvre":  "Quand les aigles attaquent",
+                      "auteur":  "Brian G. Hutton",
+                      "source":  "https://fr.wikipedia.org/wiki/Quand_les_aigles_attaquent",
+                      "art":  {
+                                  "type":  "musée · ouverture",
+                                  "annee":  1968,
+                                  "oeuvre":  "Government Museum and Art Gallery",
+                                  "auteur":  "Chandigarh",
+                                  "source":  "https://fr.wikipedia.org/wiki/Government_Museum_and_Art_Gallery"
+                              }
+                  }
+              ],
+    "12-05":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "symphonie",
+                      "annee":  1830,
+                      "oeuvre":  "Symphonie fantastique",
+                      "auteur":  "Hector Berlioz",
+                      "source":  "https://fr.wikipedia.org/wiki/Symphonie_fantastique",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1830,
+                                  "oeuvre":  "La Liberté guidant le peuple",
+                                  "auteur":  "Eugène Delacroix",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Liberté_guidant_le_peuple"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1997,
+                      "oeuvre":  "Will Hunting",
+                      "auteur":  "Gus Van Sant",
+                      "source":  "https://fr.wikipedia.org/wiki/Will_Hunting",
+                      "art":  {
+                                  "type":  "sculpture",
+                                  "annee":  1997,
+                                  "oeuvre":  "Broken Chair",
+                                  "auteur":  "Daniel Berset",
+                                  "source":  "https://fr.wikipedia.org/wiki/Broken_Chair"
+                              }
+                  }
+              ],
+    "12-06":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1846,
+                      "oeuvre":  "La Damnation de Faust",
+                      "auteur":  "Hector Berlioz",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Damnation_de_Faust",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1846,
+                                  "oeuvre":  "Un combat de coqs",
+                                  "auteur":  "Jean-Léon Gérôme",
+                                  "source":  "https://fr.wikipedia.org/wiki/Un_combat_de_coqs"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1990,
+                      "oeuvre":  "Edward aux mains d\u0027argent",
+                      "auteur":  "Tim Burton",
+                      "source":  "https://fr.wikipedia.org/wiki/Edward_aux_mains_d\u0027argent",
+                      "art":  {
+                                  "type":  "sculpture",
+                                  "annee":  1990,
+                                  "oeuvre":  "Kryptos",
+                                  "auteur":  "Jim Sanborn",
+                                  "source":  "https://fr.wikipedia.org/wiki/Kryptos_(sculpture)"
+                              }
+                  }
+              ],
+    "12-07":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1898,
+                      "oeuvre":  "Mozart et Salieri",
+                      "auteur":  "Nikolaï Rimski-Korsakov",
+                      "source":  "https://fr.wikipedia.org/wiki/Mozart_et_Salieri",
+                      "art":  {
+                                  "type":  "musée · ouverture",
+                                  "annee":  1898,
+                                  "oeuvre":  "musée Cernuschi",
+                                  "auteur":  "8e arrondissement de Paris",
+                                  "source":  "https://fr.wikipedia.org/wiki/Musée_Cernuschi"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1984,
+                      "oeuvre":  "2010 : L\u0027Année du premier contact",
+                      "auteur":  "Peter Hyams",
+                      "source":  "https://fr.wikipedia.org/wiki/2010_:_L\u0027Année_du_premier_contact",
+                      "art":  {
+                                  "type":  "musée · ouverture",
+                                  "annee":  1984,
+                                  "oeuvre":  "musée Hecht",
+                                  "auteur":  "Haïfa",
+                                  "source":  "https://fr.wikipedia.org/wiki/Musée_Hecht"
+                              }
+                  }
+              ],
+    "12-08":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "symphonie",
+                      "annee":  1813,
+                      "oeuvre":  "Symphonie nº 7 de Beethoven",
+                      "auteur":  "Ludwig van Beethoven",
+                      "source":  "https://fr.wikipedia.org/wiki/Symphonie_no_7_de_Beethoven",
+                      "art":  null
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1978,
+                      "oeuvre":  "Voyage au bout de l\u0027enfer",
+                      "auteur":  "Michael Cimino",
+                      "source":  "https://fr.wikipedia.org/wiki/Voyage_au_bout_de_l\u0027enfer",
+                      "art":  {
+                                  "type":  "musée · ouverture",
+                                  "annee":  1978,
+                                  "oeuvre":  "musée d\u0027art de Kherson",
+                                  "auteur":  "Kherson",
+                                  "source":  "https://fr.wikipedia.org/wiki/Musée_d\u0027art_de_Kherson"
+                              }
+                  }
+              ],
+    "12-09":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1905,
+                      "oeuvre":  "Salome",
+                      "auteur":  "Richard Strauss",
+                      "source":  "https://fr.wikipedia.org/wiki/Salome_(opéra)",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1905,
+                                  "oeuvre":  "Garçon à la pipe",
+                                  "auteur":  "Pablo Picasso",
+                                  "source":  "https://fr.wikipedia.org/wiki/Garçon_à_la_pipe"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1983,
+                      "oeuvre":  "Scarface",
+                      "auteur":  "Brian De Palma",
+                      "source":  "https://fr.wikipedia.org/wiki/Scarface_(film,_1983)",
+                      "art":  {
+                                  "type":  "sculpture",
+                                  "annee":  1983,
+                                  "oeuvre":  "Dona i ocell",
+                                  "auteur":  "Joan Miró / Joan Gardy Artigas",
+                                  "source":  "https://fr.wikipedia.org/wiki/Femme_et_Oiseau"
+                              }
+                  }
+              ],
+    "12-10":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1910,
+                      "oeuvre":  "La fanciulla del West",
+                      "auteur":  "Giacomo Puccini",
+                      "source":  "https://fr.wikipedia.org/wiki/La_fanciulla_del_West",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1910,
+                                  "oeuvre":  "Le Rêve",
+                                  "auteur":  "Henri Rousseau",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Rêve_(Rousseau)"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1999,
+                      "oeuvre":  "La Ligne verte",
+                      "auteur":  "Frank Darabont",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Ligne_verte_(film)",
+                      "art":  {
+                                  "type":  "sculpture",
+                                  "annee":  1999,
+                                  "oeuvre":  "Maman",
+                                  "auteur":  "Louise Bourgeois",
+                                  "source":  "https://fr.wikipedia.org/wiki/Maman_(sculpture)"
+                              }
+                  }
+              ],
+    "12-11":  [
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1987,
+                      "oeuvre":  "Wall Street",
+                      "auteur":  "Oliver Stone",
+                      "source":  "https://fr.wikipedia.org/wiki/Wall_Street_(film)",
+                      "art":  {
+                                  "type":  "musée · ouverture",
+                                  "annee":  1987,
+                                  "oeuvre":  "Musée Mimara",
+                                  "auteur":  "Donji Grad",
+                                  "source":  "https://fr.wikipedia.org/wiki/Musée_Mimara"
+                              }
+                  }
+              ],
+    "12-12":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "ballet",
+                      "annee":  1920,
+                      "oeuvre":  "La Valse",
+                      "auteur":  "Maurice Ravel",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Valse",
+                      "art":  {
+                                  "type":  "musée · ouverture",
+                                  "annee":  1920,
+                                  "oeuvre":  "musée national du Cambodge",
+                                  "auteur":  "Phnom Penh",
+                                  "source":  "https://fr.wikipedia.org/wiki/Musée_national_du_Cambodge"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1974,
+                      "oeuvre":  "Le Parrain 2",
+                      "auteur":  "Francis Ford Coppola",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Parrain,_2e_partie",
+                      "art":  {
+                                  "type":  "sculpture",
+                                  "annee":  1974,
+                                  "oeuvre":  "Cadillac Ranch",
+                                  "auteur":  "Ant Farm",
+                                  "source":  "https://fr.wikipedia.org/wiki/Cadillac_Ranch"
+                              }
+                  }
+              ],
+    "12-13":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "symphonie",
+                      "annee":  1895,
+                      "oeuvre":  "Symphonie nº 2 de Mahler",
+                      "auteur":  "Gustav Mahler",
+                      "source":  "https://fr.wikipedia.org/wiki/Symphonie_no_2_de_Mahler",
+                      "art":  {
+                                  "type":  "musée · ouverture",
+                                  "annee":  1895,
+                                  "oeuvre":  "musée russe",
+                                  "auteur":  "Saint-Pétersbourg",
+                                  "source":  "https://fr.wikipedia.org/wiki/Musée_russe"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1996,
+                      "oeuvre":  "Mars Attacks!",
+                      "auteur":  "Tim Burton",
+                      "source":  "https://fr.wikipedia.org/wiki/Mars_Attacks!",
+                      "art":  {
+                                  "type":  "musée · ouverture",
+                                  "annee":  1996,
+                                  "oeuvre":  "musée d\u0027art contemporain de Niterói",
+                                  "auteur":  "Niterói",
+                                  "source":  "https://fr.wikipedia.org/wiki/Musée_d\u0027Art_contemporain_de_Niterói"
+                              }
+                  }
+              ]
 }

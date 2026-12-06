@@ -1,12 +1,15 @@
 // =====================================================================
 // Daily Art — widget Scriptable pour l'écran verrouillé de l'iPhone
-// Affiche un fait d'histoire de l'art (peinture, musique, cinéma)
-// lié à la date du jour. Les faits sont lus en ligne dans facts.json.
+// Deux rectangles côte à côte, avec le même script :
+//   - rectangle « 1 » (gauche) : une musique classique ou un film créé
+//     ce jour-là (date complète, œuvre, auteur, type) ;
+//   - rectangle « 2 » (droite) : une œuvre d'art de la MÊME ANNÉE
+//     (année, œuvre, auteur ou ville, type).
+// Toucher un rectangle ouvre l'article Wikipédia de ce qu'il affiche.
+// Les faits sont lus en ligne dans facts.json (sur GitHub).
 //
 // Paramètre du widget (ligne « Parameter » dans les réglages du widget) :
-//   "1"   → affiche le 1er fait du jour (la peinture s'il y en a une)
-//   "2"   → affiche le 2e fait ; s'il y en a 3, alterne entre le 2e et le 3e
-//   vide  → alterne entre tous les faits du jour
+//   "1" → rectangle de gauche ; "2" → rectangle de droite.
 // =====================================================================
 
 // ---------- Réglages ----------
@@ -46,67 +49,72 @@ try {
   messageErreur = "Pas de connexion";
 }
 
-// ---------- 3. Choisir le fait à afficher ----------
+// ---------- 3. Choisir le fait du moment ----------
 
 // Le paramètre saisi dans les réglages du widget ("1", "2" ou rien)
 const position = (args.widgetParameter ?? "").trim();
 
-// Liste des faits parmi lesquels ce widget peut choisir
-let candidats;
-if (position === "1") {
-  candidats = faitsDuJour.slice(0, 1); // seulement le 1er
-} else if (position === "2") {
-  candidats = faitsDuJour.slice(1);    // le 2e et, s'il existe, le 3e
-} else {
-  candidats = faitsDuJour;             // tous
-}
-
-// Alternance selon l'heure : on garde le reste de la division (opérateur %)
-// Ex. avec 2 candidats : heures paires → 1er, heures impaires → 2e
+// Les DEUX rectangles choisissent le même fait de gauche, selon l'heure :
+// avec 2 faits (musique puis film), heures paires → musique, impaires → film.
+// Ainsi, le rectangle de droite montre toujours l'œuvre d'art de la même
+// année que le rectangle de gauche.
 let fait = null;
-if (candidats.length > 0) {
-  fait = candidats[maintenant.getHours() % candidats.length];
+if (faitsDuJour.length > 0) {
+  fait = faitsDuJour[maintenant.getHours() % faitsDuJour.length];
 }
 
-// ---------- 4. Construire le widget ----------
+// ---------- 4. Petite fonction d'affichage (3 lignes) ----------
+
+// Ajoute au widget : une ligne en gras (date ou année), le titre de l'œuvre,
+// puis l'auteur et le type en plus petit, côte à côte.
+function afficher(widget, texteHaut, oeuvre, auteur, type) {
+  const ligneHaut = widget.addText(texteHaut);
+  ligneHaut.font = Font.boldSystemFont(13);
+
+  const ligneOeuvre = widget.addText(oeuvre);
+  ligneOeuvre.font = Font.semiboldSystemFont(14);
+  ligneOeuvre.lineLimit = 1;
+  ligneOeuvre.minimumScaleFactor = 0.6; // réduit si le titre est trop long
+
+  const ligneBas = widget.addStack();
+  ligneBas.layoutHorizontally();
+  ligneBas.centerAlignContent();
+
+  if (auteur) {
+    const texteAuteur = ligneBas.addText(auteur);
+    texteAuteur.font = Font.systemFont(12);
+    texteAuteur.lineLimit = 1;
+    texteAuteur.minimumScaleFactor = 0.7;
+    ligneBas.addText("  ·  ").font = Font.systemFont(10);
+  }
+  const texteType = ligneBas.addText(type);
+  texteType.font = Font.systemFont(10);
+  texteType.textOpacity = 0.7; // un peu plus discret
+}
+
+// ---------- 5. Construire le widget ----------
 
 const widget = new ListWidget();
 
 if (messageErreur) {
   widget.addText(messageErreur);
-} else if (faitsDuJour.length === 0) {
-  widget.addText("Daily Art : aucun fait aujourd'hui");
 } else if (fait === null) {
-  // Widget « 2 » un jour où il n'y a qu'un seul fait
-  const ligne = widget.addText("Daily Art : un seul fait aujourd'hui");
+  const ligne = widget.addText("Daily Art : aucun fait aujourd'hui");
   ligne.font = Font.systemFont(11);
   ligne.textOpacity = 0.7;
+} else if (position === "2") {
+  // Rectangle de droite : l'œuvre d'art de la même année
+  // (rien du tout si aucune œuvre assez célèbre n'existe pour cette année)
+  if (fait.art) {
+    afficher(widget, String(fait.art.annee), fait.art.oeuvre, fait.art.auteur, fait.art.type);
+    widget.url = fait.art.source; // toucher → article Wikipédia de l'œuvre d'art
+  }
 } else {
-  // Ligne 1 : la date complète, en gras (ex. « 5 décembre 1830 »)
+  // Rectangle de gauche (paramètre « 1 » ou vide) : le fait du jour
   const [mois, jour] = cle.split("-");
   const texteDate = Number(jour) + " " + MOIS[Number(mois)] + " " + fait.annee;
-  const ligneDate = widget.addText(texteDate);
-  ligneDate.font = Font.boldSystemFont(13);
-
-  // Ligne 2 : le titre de l'œuvre (réduit si trop long, sur une seule ligne)
-  const ligneOeuvre = widget.addText(fait.oeuvre);
-  ligneOeuvre.font = Font.semiboldSystemFont(14);
-  ligneOeuvre.lineLimit = 1;
-  ligneOeuvre.minimumScaleFactor = 0.6;
-
-  // Ligne 3 : l'auteur, puis le type d'œuvre en plus petit, côte à côte
-  const ligneBas = widget.addStack();
-  ligneBas.layoutHorizontally();
-  ligneBas.centerAlignContent();
-
-  const texteAuteur = ligneBas.addText(fait.auteur);
-  texteAuteur.font = Font.systemFont(12);
-  texteAuteur.lineLimit = 1;
-  texteAuteur.minimumScaleFactor = 0.7;
-
-  const texteType = ligneBas.addText("  ·  " + fait.type);
-  texteType.font = Font.systemFont(10);
-  texteType.textOpacity = 0.7; // un peu plus discret
+  afficher(widget, texteDate, fait.oeuvre, fait.auteur, fait.type);
+  widget.url = fait.source; // toucher → article Wikipédia du fait
 }
 
 // Demander à iOS de rafraîchir au début de l'heure suivante
@@ -116,7 +124,7 @@ const heureSuivante = new Date(maintenant);
 heureSuivante.setHours(maintenant.getHours() + 1, 0, 0, 0);
 widget.refreshAfterDate = heureSuivante;
 
-// ---------- 5. Afficher ----------
+// ---------- 6. Afficher ----------
 
 if (config.runsInAccessoryWidget || config.runsInWidget) {
   // Lancé depuis l'écran verrouillé (ou d'accueil) : on donne le widget à iOS
