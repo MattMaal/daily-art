@@ -4269,6 +4269,915 @@
                               }
                   }
               ],
+    "06-01":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1836,
+                      "oeuvre":  "Il campanello di notte",
+                      "auteur":  "Gaetano Donizetti",
+                      "source":  "https://fr.wikipedia.org/wiki/Il_campanello_di_notte",
+                      "art":  {
+                                  "type":  "roman",
+                                  "annee":  1836,
+                                  "oeuvre":  "Les Papiers posthumes du Pickwick Club",
+                                  "auteur":  "Charles Dickens",
+                                  "source":  "https://fr.wikipedia.org/wiki/Les_Papiers_posthumes_du_Pickwick_Club"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1990,
+                      "oeuvre":  "Total Recall",
+                      "auteur":  "Paul Verhoeven",
+                      "source":  "https://fr.wikipedia.org/wiki/Total_Recall",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1990,
+                                  "oeuvre":  "Shrek!",
+                                  "auteur":  "William Steig",
+                                  "source":  "https://fr.wikipedia.org/wiki/Shrek_!"
+                              }
+                  }
+              ],
+    "06-02":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1713,
+                      "oeuvre":  "Silla",
+                      "auteur":  "Georg Friedrich Haendel",
+                      "source":  "https://fr.wikipedia.org/wiki/Silla_(opéra)",
+                      "art":  null
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1969,
+                      "oeuvre":  "L\u0027or se barre",
+                      "auteur":  "Peter Collinson",
+                      "source":  "https://fr.wikipedia.org/wiki/L\u0027or_se_barre",
+                      "art":  {
+                                  "type":  "sculpture",
+                                  "annee":  1969,
+                                  "oeuvre":  "horloge universelle Urania",
+                                  "auteur":  "Hans-Joachim Kunsch / Erich John",
+                                  "source":  "https://fr.wikipedia.org/wiki/Horloge_universelle_Urania"
+                              }
+                  }
+              ],
+    "06-03":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1975,
+                      "oeuvre":  "Chicago",
+                      "auteur":  "John Kander",
+                      "source":  "https://fr.wikipedia.org/wiki/Chicago_(comédie_musicale)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1975,
+                                  "oeuvre":  "Le Livre vert",
+                                  "auteur":  "Mouammar Kadhafi",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Livre_vert"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1988,
+                      "oeuvre":  "Big",
+                      "auteur":  "Penny Marshall",
+                      "source":  "https://fr.wikipedia.org/wiki/Big_(film)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1988,
+                                  "oeuvre":  "L\u0027Alchimiste",
+                                  "auteur":  "Paulo Coelho",
+                                  "source":  "https://fr.wikipedia.org/wiki/L\u0027Alchimiste_(roman,_Coelho)"
+                              }
+                  }
+              ],
+    "06-04":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1811,
+                      "oeuvre":  "Abu Hassan",
+                      "auteur":  "Carl Maria von Weber",
+                      "source":  "https://fr.wikipedia.org/wiki/Abu_Hassan",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1811,
+                                  "oeuvre":  "Jupiter et Thétis",
+                                  "auteur":  "Jean-Auguste-Dominique Ingres",
+                                  "source":  "https://fr.wikipedia.org/wiki/Jupiter_et_Thétis"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1982,
+                      "oeuvre":  "Star Trek 2 : La Colère de Khan",
+                      "auteur":  "Nicholas Meyer",
+                      "source":  "https://fr.wikipedia.org/wiki/Star_Trek_2_:_La_Colère_de_Khan",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1982,
+                                  "oeuvre":  "Running Man",
+                                  "auteur":  "Stephen King",
+                                  "source":  "https://fr.wikipedia.org/wiki/Running_Man"
+                              }
+                  }
+              ],
+    "06-05":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1843,
+                      "oeuvre":  "Maria di Rohan",
+                      "auteur":  "Gaetano Donizetti",
+                      "source":  "https://fr.wikipedia.org/wiki/Maria_di_Rohan",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1843,
+                                  "oeuvre":  "Sur la Question juive",
+                                  "auteur":  "Karl Marx",
+                                  "source":  "https://fr.wikipedia.org/wiki/Sur_la_Question_juive"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1992,
+                      "oeuvre":  "Jeux de guerre",
+                      "auteur":  "Phillip Noyce",
+                      "source":  "https://fr.wikipedia.org/wiki/Jeux_de_guerre_(film)",
+                      "art":  {
+                                  "type":  "sculpture",
+                                  "annee":  1992,
+                                  "oeuvre":  "La Cara de Barcelona",
+                                  "auteur":  "Roy Lichtenstein",
+                                  "source":  "https://fr.wikipedia.org/wiki/Miss_Barcelona"
+                              }
+                  }
+              ],
+    "06-06":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1867,
+                      "oeuvre":  "L\u0027oca del Cairo",
+                      "auteur":  "Wolfgang Amadeus Mozart",
+                      "source":  "https://fr.wikipedia.org/wiki/L\u0027oca_del_Cairo",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1867,
+                                  "oeuvre":  "La Dame en blanc au jardin",
+                                  "auteur":  "Claude Monet",
+                                  "source":  "https://fr.wikipedia.org/wiki/Dame_en_blanc_au_jardin"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1983,
+                      "oeuvre":  "Octopussy",
+                      "auteur":  "John Glen",
+                      "source":  "https://fr.wikipedia.org/wiki/Octopussy",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1983,
+                                  "oeuvre":  "Christine",
+                                  "auteur":  "Stephen King",
+                                  "source":  "https://fr.wikipedia.org/wiki/Christine_(roman)"
+                              }
+                  }
+              ],
+    "06-07":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1945,
+                      "oeuvre":  "Peter Grimes",
+                      "auteur":  "Benjamin Britten",
+                      "source":  "https://fr.wikipedia.org/wiki/Peter_Grimes",
+                      "art":  {
+                                  "type":  "roman",
+                                  "annee":  1945,
+                                  "oeuvre":  "La Ferme des animaux",
+                                  "auteur":  "George Orwell",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Ferme_des_animaux"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1996,
+                      "oeuvre":  "Rock",
+                      "auteur":  "Michael Bay",
+                      "source":  "https://fr.wikipedia.org/wiki/Rock_(film)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1996,
+                                  "oeuvre":  "Désolation",
+                                  "auteur":  "Stephen King",
+                                  "source":  "https://fr.wikipedia.org/wiki/Désolation_(roman)"
+                              }
+                  }
+              ],
+    "06-08":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "ballet",
+                      "annee":  1912,
+                      "oeuvre":  "Daphnis et Chloé",
+                      "auteur":  "Maurice Ravel",
+                      "source":  "https://fr.wikipedia.org/wiki/Daphnis_et_Chloé_(ballet)",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1912,
+                                  "oeuvre":  "Nu descendant un escalier",
+                                  "auteur":  "Marcel Duchamp",
+                                  "source":  "https://fr.wikipedia.org/wiki/Nu_descendant_un_escalier_(N°2)"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1984,
+                      "oeuvre":  "SOS Fantômes",
+                      "auteur":  "Ivan Reitman",
+                      "source":  "https://fr.wikipedia.org/wiki/SOS_Fantômes",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1984,
+                                  "oeuvre":  "La Peau sur les os",
+                                  "auteur":  "Stephen King",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Peau_sur_les_os"
+                              }
+                  }
+              ],
+    "06-09":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "symphonie",
+                      "annee":  1902,
+                      "oeuvre":  "Symphonie nº 3 de Mahler",
+                      "auteur":  "Gustav Mahler",
+                      "source":  "https://fr.wikipedia.org/wiki/Symphonie_no_3_de_Mahler",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1902,
+                                  "oeuvre":  "Le Chien des Baskerville",
+                                  "auteur":  "Arthur Conan Doyle",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Chien_des_Baskerville"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1993,
+                      "oeuvre":  "Jurassic Park",
+                      "auteur":  "Steven Spielberg",
+                      "source":  "https://fr.wikipedia.org/wiki/Jurassic_Park",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1993,
+                                  "oeuvre":  "Le Guet des orfèvres",
+                                  "auteur":  "Terry Pratchett",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Guet_des_orfèvres"
+                              }
+                  }
+              ],
+    "06-10":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1865,
+                      "oeuvre":  "Tristan und Isolde",
+                      "auteur":  "Richard Wagner",
+                      "source":  "https://fr.wikipedia.org/wiki/Tristan_und_Isolde",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1865,
+                                  "oeuvre":  "Jo, la belle Irlandaise",
+                                  "auteur":  "Gustave Courbet",
+                                  "source":  "https://fr.wikipedia.org/wiki/Jo,_la_belle_Irlandaise"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film d\u0027animation",
+                      "annee":  1995,
+                      "oeuvre":  "Pocahontas : Une légende indienne",
+                      "auteur":  "Mike Gabriel / Eric Goldberg",
+                      "source":  "https://fr.wikipedia.org/wiki/Pocahontas_:_Une_légende_indienne",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1995,
+                                  "oeuvre":  "Les Royaumes du Nord",
+                                  "auteur":  "Philip Pullman",
+                                  "source":  "https://fr.wikipedia.org/wiki/Les_Royaumes_du_Nord"
+                              }
+                  }
+              ],
+    "06-11":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1960,
+                      "oeuvre":  "Le Songe d\u0027une nuit d\u0027été",
+                      "auteur":  "Benjamin Britten",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Songe_d\u0027une_nuit_d\u0027été_(Britten)",
+                      "art":  {
+                                  "type":  "sculpture",
+                                  "annee":  1960,
+                                  "oeuvre":  "Statue équestre du Maréchal Mannerheim",
+                                  "auteur":  "Aimo Tukiainen / Oskari Jauhiainen / Heikki Häiväoja / Kain Tapper / Osmo Sipari",
+                                  "source":  "https://fr.wikipedia.org/wiki/Statue_équestre_du_Maréchal_Mannerheim"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1986,
+                      "oeuvre":  "La Folle Journée de Ferris Bueller",
+                      "auteur":  "John Hughes",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Folle_Journée_de_Ferris_Bueller",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1986,
+                                  "oeuvre":  "Ça",
+                                  "auteur":  "Stephen King",
+                                  "source":  "https://fr.wikipedia.org/wiki/Ça_(roman)"
+                              }
+                  }
+              ],
+    "06-12":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1946,
+                      "oeuvre":  "Guerre et Paix",
+                      "auteur":  "Serge Prokofiev",
+                      "source":  "https://fr.wikipedia.org/wiki/Guerre_et_Paix_(opéra)",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1946,
+                                  "oeuvre":  "La Tentation de saint Antoine",
+                                  "auteur":  "Salvador Dalí",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Tentation_de_saint_Antoine_(Dalí)"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1981,
+                      "oeuvre":  "Les Aventuriers de l\u0027arche perdue",
+                      "auteur":  "Steven Spielberg",
+                      "source":  "https://fr.wikipedia.org/wiki/Les_Aventuriers_de_l\u0027arche_perdue",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1981,
+                                  "oeuvre":  "Les Enfants de minuit",
+                                  "auteur":  "Salman Rushdie",
+                                  "source":  "https://fr.wikipedia.org/wiki/Les_Enfants_de_minuit"
+                              }
+                  }
+              ],
+    "06-13":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "ballet",
+                      "annee":  1911,
+                      "oeuvre":  "Petrouchka",
+                      "auteur":  "Igor Stravinsky",
+                      "source":  "https://fr.wikipedia.org/wiki/Petrouchka",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1911,
+                                  "oeuvre":  "Le Pigeon aux petits pois",
+                                  "auteur":  "Pablo Picasso",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Pigeon_aux_petits_pois"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1978,
+                      "oeuvre":  "Grease",
+                      "auteur":  "Randal Kleiser",
+                      "source":  "https://fr.wikipedia.org/wiki/Grease_(film)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1978,
+                                  "oeuvre":  "L\u0027orientalisme",
+                                  "auteur":  "Edward Saïd",
+                                  "source":  "https://fr.wikipedia.org/wiki/L\u0027Orientalisme"
+                              }
+                  }
+              ],
+    "06-14":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "ballet",
+                      "annee":  1876,
+                      "oeuvre":  "Sylvia",
+                      "auteur":  "Léo Delibes",
+                      "source":  "https://fr.wikipedia.org/wiki/Sylvia_ou_la_Nymphe_de_Diane",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1876,
+                                  "oeuvre":  "La Balançoire",
+                                  "auteur":  "Auguste Renoir",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Balançoire_(Renoir)"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1991,
+                      "oeuvre":  "Robin des Bois, prince des voleurs",
+                      "auteur":  "Kevin Reynolds",
+                      "source":  "https://fr.wikipedia.org/wiki/Robin_des_Bois,_prince_des_voleurs",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1991,
+                                  "oeuvre":  "Le Monde de Sophie",
+                                  "auteur":  "Jostein Gaarder",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Monde_de_Sophie"
+                              }
+                  }
+              ],
+    "06-15":  [
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film d\u0027animation",
+                      "annee":  1994,
+                      "oeuvre":  "Le Roi lion",
+                      "auteur":  "Roger Allers / Rob Minkoff",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Roi_lion",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1994,
+                                  "oeuvre":  "Un long chemin vers la liberté",
+                                  "auteur":  "Nelson Mandela",
+                                  "source":  "https://fr.wikipedia.org/wiki/Un_long_chemin_vers_la_liberté"
+                              }
+                  }
+              ],
+    "06-16":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1973,
+                      "oeuvre":  "Death in Venice",
+                      "auteur":  "Benjamin Britten",
+                      "source":  "https://fr.wikipedia.org/wiki/Death_in_Venice",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1973,
+                                  "oeuvre":  "Ceux qui partent d\u0027Omelas",
+                                  "auteur":  "Ursula K. Le Guin",
+                                  "source":  "https://fr.wikipedia.org/wiki/Ceux_qui_partent_d\u0027Omelas"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film d\u0027animation",
+                      "annee":  1955,
+                      "oeuvre":  "La Belle et le Clochard",
+                      "auteur":  "Clyde Geronimi / Wilfred Jackson / Hamilton Luske",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Belle_et_le_Clochard",
+                      "art":  {
+                                  "type":  "sculpture",
+                                  "annee":  1955,
+                                  "oeuvre":  "monument d\u0027Adam Mickiewicz",
+                                  "auteur":  "Teodor Rygier",
+                                  "source":  "https://fr.wikipedia.org/wiki/Monument_d\u0027Adam_Mickiewicz_(Cracovie)"
+                              }
+                  }
+              ],
+    "06-17":  [
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1983,
+                      "oeuvre":  "Superman 3",
+                      "auteur":  "Richard Lester",
+                      "source":  "https://fr.wikipedia.org/wiki/Superman_3",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1983,
+                                  "oeuvre":  "L\u0027Année du loup-garou",
+                                  "auteur":  "Stephen King",
+                                  "source":  "https://fr.wikipedia.org/wiki/L\u0027Année_du_loup-garou"
+                              }
+                  }
+              ],
+    "06-18":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1821,
+                      "oeuvre":  "Der Freischütz",
+                      "auteur":  "Carl Maria von Weber",
+                      "source":  "https://fr.wikipedia.org/wiki/Der_Freischütz",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1821,
+                                  "oeuvre":  "La Charrette de foin",
+                                  "auteur":  "John Constable",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Charrette_de_foin"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film d\u0027animation",
+                      "annee":  1999,
+                      "oeuvre":  "Tarzan",
+                      "auteur":  "Chris Buck / Kevin Lima",
+                      "source":  "https://fr.wikipedia.org/wiki/Tarzan_(film,_1999)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1999,
+                                  "oeuvre":  "Hannibal",
+                                  "auteur":  "Thomas Harris",
+                                  "source":  "https://fr.wikipedia.org/wiki/Hannibal_(roman)"
+                              }
+                  }
+              ],
+    "06-19":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1825,
+                      "oeuvre":  "Il viaggio a Reims",
+                      "auteur":  "Gioachino Rossini",
+                      "source":  "https://fr.wikipedia.org/wiki/Il_viaggio_a_Reims",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1825,
+                                  "oeuvre":  "Le Watzmann",
+                                  "auteur":  "Caspar David Friedrich",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Watzmann"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film d\u0027animation",
+                      "annee":  1977,
+                      "oeuvre":  "Les Aventures de Bernard et Bianca",
+                      "auteur":  "Wolfgang Reitherman / John Lounsbery / Art Stevens",
+                      "source":  "https://fr.wikipedia.org/wiki/Les_Aventures_de_Bernard_et_Bianca",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1977,
+                                  "oeuvre":  "Le Royaume de la rivière",
+                                  "auteur":  "Katherine Paterson",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Royaume_de_la_rivière"
+                              }
+                  }
+              ],
+    "06-20":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1894,
+                      "oeuvre":  "La Navarraise",
+                      "auteur":  "Jules Massenet",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Navarraise",
+                      "art":  {
+                                  "type":  "sculpture",
+                                  "annee":  1894,
+                                  "oeuvre":  "statue d\u0027Alexandre II à Helsinki",
+                                  "auteur":  "Johannes Takanen / Walter Runeberg",
+                                  "source":  "https://fr.wikipedia.org/wiki/Statue_d\u0027Alexandre_II_à_Helsinki"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1975,
+                      "oeuvre":  "Les Dents de la mer",
+                      "auteur":  "Steven Spielberg",
+                      "source":  "https://fr.wikipedia.org/wiki/Les_Dents_de_la_mer",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1975,
+                                  "oeuvre":  "Salem",
+                                  "auteur":  "Stephen King",
+                                  "source":  "https://fr.wikipedia.org/wiki/Salem_(roman)"
+                              }
+                  }
+              ],
+    "06-21":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1868,
+                      "oeuvre":  "Die Meistersinger von Nürnberg",
+                      "auteur":  "Richard Wagner",
+                      "source":  "https://fr.wikipedia.org/wiki/Die_Meistersinger_von_Nürnberg",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1868,
+                                  "oeuvre":  "En été",
+                                  "auteur":  "Auguste Renoir",
+                                  "source":  "https://fr.wikipedia.org/wiki/En_été,_la_Bohémienne"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film d\u0027animation",
+                      "annee":  1996,
+                      "oeuvre":  "Le Bossu de Notre-Dame",
+                      "auteur":  "Gary Trousdale / Kirk Wise",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Bossu_de_Notre-Dame",
+                      "art":  {
+                                  "type":  "roman",
+                                  "annee":  1996,
+                                  "oeuvre":  "Les Cendres d\u0027Angela",
+                                  "auteur":  "Frank McCourt",
+                                  "source":  "https://fr.wikipedia.org/wiki/Les_Cendres_d\u0027Angela_(roman)"
+                              }
+                  }
+              ],
+    "06-22":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1826,
+                      "oeuvre":  "Adina",
+                      "auteur":  "Gioachino Rossini",
+                      "source":  "https://fr.wikipedia.org/wiki/Adina_(opéra)",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1826,
+                                  "oeuvre":  "Le champ de maïs",
+                                  "auteur":  "John Constable",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Champ_de_blé"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1988,
+                      "oeuvre":  "Qui veut la peau de Roger Rabbit",
+                      "auteur":  "Robert Zemeckis",
+                      "source":  "https://fr.wikipedia.org/wiki/Qui_veut_la_peau_de_Roger_Rabbit",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1988,
+                                  "oeuvre":  "Une brève histoire du temps",
+                                  "auteur":  "Stephen Hawking",
+                                  "source":  "https://fr.wikipedia.org/wiki/Une_brève_histoire_du_temps"
+                              }
+                  }
+              ],
+    "06-23":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1940,
+                      "oeuvre":  "Semyon Kotko",
+                      "auteur":  "Serge Prokofiev",
+                      "source":  "https://fr.wikipedia.org/wiki/Semyon_Kotko",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1940,
+                                  "oeuvre":  "Essence",
+                                  "auteur":  "Edward Hopper",
+                                  "source":  "https://fr.wikipedia.org/wiki/Essence_(Hopper)"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1989,
+                      "oeuvre":  "Batman",
+                      "auteur":  "Tim Burton",
+                      "source":  "https://fr.wikipedia.org/wiki/Batman_(film,_1989)",
+                      "art":  {
+                                  "type":  "sculpture",
+                                  "annee":  1989,
+                                  "oeuvre":  "monument de l\u0027insurrection de Varsovie",
+                                  "auteur":  "",
+                                  "source":  "https://fr.wikipedia.org/wiki/Monument_de_l\u0027insurrection_de_Varsovie"
+                              }
+                  }
+              ],
+    "06-24":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1935,
+                      "oeuvre":  "Die schweigsame Frau",
+                      "auteur":  "Richard Strauss",
+                      "source":  "https://fr.wikipedia.org/wiki/Die_schweigsame_Frau",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1935,
+                                  "oeuvre":  "Tortilla Flat",
+                                  "auteur":  "John Steinbeck",
+                                  "source":  "https://fr.wikipedia.org/wiki/Tortilla_Flat"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1954,
+                      "oeuvre":  "Ouragan sur le Caine",
+                      "auteur":  "Edward Dmytryk",
+                      "source":  "https://fr.wikipedia.org/wiki/Ouragan_sur_le_Caine",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1954,
+                                  "oeuvre":  "Les Portes de la perception",
+                                  "auteur":  "Aldous Huxley",
+                                  "source":  "https://fr.wikipedia.org/wiki/Les_Portes_de_la_perception"
+                              }
+                  }
+              ],
+    "06-25":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "ballet",
+                      "annee":  1910,
+                      "oeuvre":  "L\u0027Oiseau de feu",
+                      "auteur":  "Igor Stravinsky",
+                      "source":  "https://fr.wikipedia.org/wiki/L\u0027Oiseau_de_feu",
+                      "art":  {
+                                  "type":  "roman",
+                                  "annee":  1910,
+                                  "oeuvre":  "Le Fantôme de l\u0027Opéra",
+                                  "auteur":  "Gaston Leroux",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Fantôme_de_l\u0027Opéra"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1982,
+                      "oeuvre":  "Blade Runner",
+                      "auteur":  "Ridley Scott",
+                      "source":  "https://fr.wikipedia.org/wiki/Blade_Runner_(film)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1982,
+                                  "oeuvre":  "Fondation foudroyée",
+                                  "auteur":  "Isaac Asimov",
+                                  "source":  "https://fr.wikipedia.org/wiki/Fondation_foudroyée"
+                              }
+                  }
+              ],
+    "06-26":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1870,
+                      "oeuvre":  "La Walkyrie",
+                      "auteur":  "Richard Wagner",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Walkyrie",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1870,
+                                  "oeuvre":  "L\u0027Atelier de la rue de la Condamine",
+                                  "auteur":  "Frédéric Bazille / Édouard Manet",
+                                  "source":  "https://fr.wikipedia.org/wiki/L\u0027Atelier_de_Bazille"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1925,
+                      "oeuvre":  "La Ruée vers l\u0027or",
+                      "auteur":  "Charlie Chaplin",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Ruée_vers_l\u0027or",
+                      "art":  {
+                                  "type":  "théâtre",
+                                  "annee":  1925,
+                                  "oeuvre":  "Gatsby le Magnifique",
+                                  "auteur":  "F. Scott Fitzgerald",
+                                  "source":  "https://fr.wikipedia.org/wiki/Gatsby_le_Magnifique"
+                              }
+                  }
+              ],
+    "06-27":  [
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1973,
+                      "oeuvre":  "Vivre et laisser mourir",
+                      "auteur":  "Guy Hamilton",
+                      "source":  "https://fr.wikipedia.org/wiki/Vivre_et_laisser_mourir_(film)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1973,
+                                  "oeuvre":  "Momo",
+                                  "auteur":  "Michael Ende",
+                                  "source":  "https://fr.wikipedia.org/wiki/Momo_(roman)"
+                              }
+                  }
+              ],
+    "06-28":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "ballet",
+                      "annee":  1841,
+                      "oeuvre":  "Giselle",
+                      "auteur":  "Adolphe Adam",
+                      "source":  "https://fr.wikipedia.org/wiki/Giselle_(ballet)",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1841,
+                                  "oeuvre":  "Femme au miroir",
+                                  "auteur":  "Christoffer Wilhelm Eckersberg",
+                                  "source":  "https://fr.wikipedia.org/wiki/Femme_au_miroir_(Eckersberg)"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1996,
+                      "oeuvre":  "Striptease",
+                      "auteur":  "Andrew Bergman",
+                      "source":  "https://fr.wikipedia.org/wiki/Striptease_(film,_1996)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1996,
+                                  "oeuvre":  "L\u0027Infinie comédie",
+                                  "auteur":  "David Foster Wallace",
+                                  "source":  "https://fr.wikipedia.org/wiki/L\u0027Infinie_Comédie"
+                              }
+                  }
+              ],
+    "06-29":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1888,
+                      "oeuvre":  "Les Fées",
+                      "auteur":  "Richard Wagner",
+                      "source":  "https://fr.wikipedia.org/wiki/Die_Feen",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1888,
+                                  "oeuvre":  "Terrasse du café le soir",
+                                  "auteur":  "Vincent van Gogh",
+                                  "source":  "https://fr.wikipedia.org/wiki/Terrasse_du_café_le_soir"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1988,
+                      "oeuvre":  "Un prince à New York",
+                      "auteur":  "John Landis",
+                      "source":  "https://fr.wikipedia.org/wiki/Un_prince_à_New_York",
+                      "art":  {
+                                  "type":  "roman",
+                                  "annee":  1988,
+                                  "oeuvre":  "Le Pendule de Foucault",
+                                  "auteur":  "Umberto Eco",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Pendule_de_Foucault"
+                              }
+                  }
+              ],
+    "06-30":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opérette",
+                      "annee":  1865,
+                      "oeuvre":  "Die schöne Galathée",
+                      "auteur":  "Franz von Suppé",
+                      "source":  "https://fr.wikipedia.org/wiki/Die_schöne_Galathée",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1865,
+                                  "oeuvre":  "Le Combat du Kearsarge et de l\u0027Alabama",
+                                  "auteur":  "Édouard Manet",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Combat_du_Kearsarge_et_de_l\u0027Alabama"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1995,
+                      "oeuvre":  "Apollo 13",
+                      "auteur":  "Ron Howard",
+                      "source":  "https://fr.wikipedia.org/wiki/Apollo_13_(film)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1995,
+                                  "oeuvre":  "Le Temps du mépris",
+                                  "auteur":  "Andrzej Sapkowski",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Temps_du_mépris"
+                              }
+                  }
+              ],
     "12-01":  [
                   {
                       "domaine":  "musique",
