@@ -7129,6 +7129,965 @@
                       "art":  null
                   }
               ],
+    "10-01":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "symphonie",
+                      "annee":  1961,
+                      "oeuvre":  "Symphonie nº 12 de Chostakovitch",
+                      "auteur":  "Dmitri Chostakovitch",
+                      "source":  "https://fr.wikipedia.org/wiki/Symphonie_no_12_de_Chostakovitch",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1961,
+                                  "oeuvre":  "Le Cheval pâle",
+                                  "auteur":  "Agatha Christie",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Cheval_pâle"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1968,
+                      "oeuvre":  "La Nuit des morts-vivants",
+                      "auteur":  "George Andrew Romero",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Nuit_des_morts-vivants",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1968,
+                                  "oeuvre":  "2001 : l\u0027Odyssée de l\u0027espace",
+                                  "auteur":  "Arthur C. Clarke",
+                                  "source":  "https://fr.wikipedia.org/wiki/2001_:_L\u0027Odyssée_de_l\u0027espace_(roman)"
+                              }
+                  }
+              ],
+    "10-02":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "œuvre musicale",
+                      "annee":  1960,
+                      "oeuvre":  "Quatuor à cordes nº 8 de Chostakovitch",
+                      "auteur":  "Dmitri Chostakovitch",
+                      "source":  "https://fr.wikipedia.org/wiki/Quatuor_à_cordes_no_8_de_Chostakovitch",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1960,
+                                  "oeuvre":  "La Constitution de la liberté",
+                                  "auteur":  "Friedrich Hayek",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Constitution_de_la_liberté"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1937,
+                      "oeuvre":  "La Vie d\u0027Émile Zola",
+                      "auteur":  "William Dieterle",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Vie_d\u0027Émile_Zola",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1937,
+                                  "oeuvre":  "La Femme qui pleure",
+                                  "auteur":  "Pablo Picasso",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Femme_qui_pleure_(Picasso)"
+                              }
+                  }
+              ],
+    "10-03":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1883,
+                      "oeuvre":  "Eine Nacht in Venedig",
+                      "auteur":  "Johann Strauss II",
+                      "source":  "https://fr.wikipedia.org/wiki/Eine_Nacht_in_Venedig",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1883,
+                                  "oeuvre":  "Danse à la campagne",
+                                  "auteur":  "Auguste Renoir",
+                                  "source":  "https://fr.wikipedia.org/wiki/Danse_à_la_campagne"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1941,
+                      "oeuvre":  "Le Faucon maltais",
+                      "auteur":  "John Huston",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Faucon_maltais_(film,_1941)",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1941,
+                                  "oeuvre":  "La Peur de la liberté",
+                                  "auteur":  "Erich Fromm",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Peur_de_la_liberté"
+                              }
+                  }
+              ],
+    "10-04":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1815,
+                      "oeuvre":  "Elisabetta, regina d\u0027Inghilterra",
+                      "auteur":  "Gioachino Rossini",
+                      "source":  "https://fr.wikipedia.org/wiki/Elisabetta,_regina_d\u0027Inghilterra",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1815,
+                                  "oeuvre":  "Didon construisant Carthage ou l\u0027Ascension de l\u0027Empire carthaginois",
+                                  "auteur":  "William Turner",
+                                  "source":  "https://fr.wikipedia.org/wiki/Didon_construisant_Carthage_ou_l\u0027Ascension_de_l\u0027Empire_carthaginois"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1987,
+                      "oeuvre":  "Le Dernier Empereur",
+                      "auteur":  "Bernardo Bertolucci",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Dernier_Empereur",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1987,
+                                  "oeuvre":  "Les Trois Cartes",
+                                  "auteur":  "Stephen King",
+                                  "source":  "https://fr.wikipedia.org/wiki/Les_Trois_Cartes"
+                              }
+                  }
+              ],
+    "10-05":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1762,
+                      "oeuvre":  "Orphée et Eurydice",
+                      "auteur":  "Christoph Willibald Gluck",
+                      "source":  "https://fr.wikipedia.org/wiki/Orphée_et_Eurydice_(Gluck)",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1762,
+                                  "oeuvre":  "Whistlejacket",
+                                  "auteur":  "George Stubbs",
+                                  "source":  "https://fr.wikipedia.org/wiki/Whistlejacket"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1962,
+                      "oeuvre":  "James Bond 007 contre Dr No",
+                      "auteur":  "Terence Young",
+                      "source":  "https://fr.wikipedia.org/wiki/James_Bond_007_contre_Dr_No",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1962,
+                                  "oeuvre":  "L\u0027Orange mécanique",
+                                  "auteur":  "Anthony Burgess",
+                                  "source":  "https://fr.wikipedia.org/wiki/L\u0027Orange_mécanique"
+                              }
+                  }
+              ],
+    "10-06":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1868,
+                      "oeuvre":  "La Périchole",
+                      "auteur":  "Jacques Offenbach",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Périchole",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1868,
+                                  "oeuvre":  "Émile Zola",
+                                  "auteur":  "Édouard Manet",
+                                  "source":  "https://fr.wikipedia.org/wiki/Portrait_d\u0027Émile_Zola"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1927,
+                      "oeuvre":  "Le Chanteur de jazz",
+                      "auteur":  "Alan Crosland",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Chanteur_de_jazz",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1927,
+                                  "oeuvre":  "L\u0027Avenir d\u0027une illusion",
+                                  "auteur":  "Sigmund Freud",
+                                  "source":  "https://fr.wikipedia.org/wiki/L\u0027Avenir_d\u0027une_illusion"
+                              }
+                  }
+              ],
+    "10-07":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1909,
+                      "oeuvre":  "Le Coq d\u0027or",
+                      "auteur":  "Nikolaï Rimski-Korsakov",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Coq_d\u0027or_(opéra)",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1909,
+                                  "oeuvre":  "Matérialisme et empiriocriticisme",
+                                  "auteur":  "Lénine",
+                                  "source":  "https://fr.wikipedia.org/wiki/Matérialisme_et_empiriocriticisme"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1971,
+                      "oeuvre":  "French Connection",
+                      "auteur":  "William Friedkin",
+                      "source":  "https://fr.wikipedia.org/wiki/French_Connection_(film)",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1971,
+                                  "oeuvre":  "Théorie de la justice",
+                                  "auteur":  "John Rawls",
+                                  "source":  "https://fr.wikipedia.org/wiki/Théorie_de_la_justice"
+                              }
+                  }
+              ],
+    "10-08":  [
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1978,
+                      "oeuvre":  "Sonate d\u0027automne",
+                      "auteur":  "Ingmar Bergman",
+                      "source":  "https://fr.wikipedia.org/wiki/Sonate_d\u0027automne",
+                      "art":  null
+                  }
+              ],
+    "10-09":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1826,
+                      "oeuvre":  "Le Siège de Corinthe",
+                      "auteur":  "Gioachino Rossini",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Siège_de_Corinthe",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1826,
+                                  "oeuvre":  "Le Pont de Narni",
+                                  "auteur":  "Camille Corot",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Pont_de_Narni"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1952,
+                      "oeuvre":  "Vivre",
+                      "auteur":  "Akira Kurosawa",
+                      "source":  "https://fr.wikipedia.org/wiki/Vivre_(film,_1952)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1952,
+                                  "oeuvre":  "À l\u0027est d\u0027Éden",
+                                  "auteur":  "John Steinbeck",
+                                  "source":  "https://fr.wikipedia.org/wiki/À_l\u0027est_d\u0027Éden"
+                              }
+                  }
+              ],
+    "10-10":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1929,
+                      "oeuvre":  "Le Pays du sourire",
+                      "auteur":  "Franz Lehár",
+                      "source":  "https://fr.wikipedia.org/wiki/Das_Land_des_Lächelns",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1929,
+                                  "oeuvre":  "Le Grand Masturbateur",
+                                  "auteur":  "Salvador Dalí",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Grand_Masturbateur"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1963,
+                      "oeuvre":  "Bons Baisers de Russie",
+                      "auteur":  "Terence Young",
+                      "source":  "https://fr.wikipedia.org/wiki/Bons_Baisers_de_Russie_(film)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1963,
+                                  "oeuvre":  "La Planète des singes",
+                                  "auteur":  "Pierre Boulle",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Planète_des_singes"
+                              }
+                  }
+              ],
+    "10-11":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "symphonie",
+                      "annee":  1952,
+                      "oeuvre":  "Symphonie nº 7",
+                      "auteur":  "Serge Prokofiev",
+                      "source":  "https://fr.wikipedia.org/wiki/Symphonie_no_7_de_Prokofiev",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1952,
+                                  "oeuvre":  "L\u0027Odyssée du Passeur d\u0027Aurore",
+                                  "auteur":  "C. S. Lewis",
+                                  "source":  "https://fr.wikipedia.org/wiki/L\u0027Odyssée_du_Passeur_d\u0027Aurore"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1944,
+                      "oeuvre":  "Le Port de l\u0027angoisse",
+                      "auteur":  "Howard Hawks",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Port_de_l\u0027angoisse",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1944,
+                                  "oeuvre":  "La Route de la servitude",
+                                  "auteur":  "Friedrich Hayek",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Route_de_la_servitude"
+                              }
+                  }
+              ],
+    "10-12":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1971,
+                      "oeuvre":  "Jesus Christ Superstar",
+                      "auteur":  "Andrew Lloyd Webber",
+                      "source":  "https://fr.wikipedia.org/wiki/Jesus_Christ_Superstar",
+                      "art":  {
+                                  "type":  "roman",
+                                  "annee":  1971,
+                                  "oeuvre":  "Las Vegas Parano",
+                                  "auteur":  "Hunter S. Thompson",
+                                  "source":  "https://fr.wikipedia.org/wiki/Las_Vegas_Parano_(roman)"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1957,
+                      "oeuvre":  "Quand passent les cigognes",
+                      "auteur":  "Mikhaïl Kalatozov",
+                      "source":  "https://fr.wikipedia.org/wiki/Quand_passent_les_cigognes",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1957,
+                                  "oeuvre":  "Bons baisers de Russie",
+                                  "auteur":  "Ian Fleming",
+                                  "source":  "https://fr.wikipedia.org/wiki/Bons_Baisers_de_Russie_(roman)"
+                              }
+                  }
+              ],
+    "10-13":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1960,
+                      "oeuvre":  "Il Pigmalione",
+                      "auteur":  "Gaetano Donizetti",
+                      "source":  "https://fr.wikipedia.org/wiki/Il_Pigmalione",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1960,
+                                  "oeuvre":  "Vérité et Méthode",
+                                  "auteur":  "Hans-Georg Gadamer",
+                                  "source":  "https://fr.wikipedia.org/wiki/Vérité_et_Méthode"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1950,
+                      "oeuvre":  "Ève",
+                      "auteur":  "Joseph L. Mankiewicz",
+                      "source":  "https://fr.wikipedia.org/wiki/Ève_(film,_1950)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1950,
+                                  "oeuvre":  "Chroniques martiennes",
+                                  "auteur":  "Ray Bradbury",
+                                  "source":  "https://fr.wikipedia.org/wiki/Chroniques_martiennes"
+                              }
+                  }
+              ],
+    "10-14":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "ballet",
+                      "annee":  1670,
+                      "oeuvre":  "Le Bourgeois gentilhomme",
+                      "auteur":  "Jean-Baptiste Lully",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Bourgeois_gentilhomme",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1670,
+                                  "oeuvre":  "Pensées",
+                                  "auteur":  "Blaise Pascal",
+                                  "source":  "https://fr.wikipedia.org/wiki/Pensées_(Pascal)"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1973,
+                      "oeuvre":  "Mean Streets",
+                      "auteur":  "Martin Scorsese",
+                      "source":  "https://fr.wikipedia.org/wiki/Mean_Streets",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1973,
+                                  "oeuvre":  "Le Petit Déjeuner des champions",
+                                  "auteur":  "Kurt Vonnegut",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Breakfast_du_champion"
+                              }
+                  }
+              ],
+    "10-15":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "symphonie",
+                      "annee":  1905,
+                      "oeuvre":  "La Mer",
+                      "auteur":  "Claude Debussy",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Mer_(Debussy)",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1905,
+                                  "oeuvre":  "Les Trois Âges de la femme",
+                                  "auteur":  "Gustav Klimt",
+                                  "source":  "https://fr.wikipedia.org/wiki/Les_Trois_Âges_de_la_femme"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1940,
+                      "oeuvre":  "Le Dictateur",
+                      "auteur":  "Charlie Chaplin",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Dictateur",
+                      "art":  {
+                                  "type":  "roman",
+                                  "annee":  1940,
+                                  "oeuvre":  "Pour qui sonne le glas",
+                                  "auteur":  "Ernest Hemingway",
+                                  "source":  "https://fr.wikipedia.org/wiki/Pour_qui_sonne_le_glas_(roman)"
+                              }
+                  }
+              ],
+    "10-16":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1926,
+                      "oeuvre":  "Háry János",
+                      "auteur":  "Zoltán Kodály",
+                      "source":  "https://fr.wikipedia.org/wiki/Háry_János",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1926,
+                                  "oeuvre":  "Le soleil se lève aussi",
+                                  "auteur":  "Ernest Hemingway",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_soleil_se_lève_aussi"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1952,
+                      "oeuvre":  "Les Feux de la rampe",
+                      "auteur":  "Charlie Chaplin",
+                      "source":  "https://fr.wikipedia.org/wiki/Les_Feux_de_la_rampe",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1952,
+                                  "oeuvre":  "Jeux de glaces",
+                                  "auteur":  "Agatha Christie",
+                                  "source":  "https://fr.wikipedia.org/wiki/Jeux_de_glaces"
+                              }
+                  }
+              ],
+    "10-17":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1771,
+                      "oeuvre":  "Ascanio in Alba",
+                      "auteur":  "Wolfgang Amadeus Mozart",
+                      "source":  "https://fr.wikipedia.org/wiki/Ascanio_in_Alba",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1771,
+                                  "oeuvre":  "L\u0027Alchimiste découvrant le phosphore",
+                                  "auteur":  "Joseph Wright of Derby",
+                                  "source":  "https://fr.wikipedia.org/wiki/L\u0027Alchimiste_découvrant_le_phosphore"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1956,
+                      "oeuvre":  "Le Tour du monde en quatre-vingts jours",
+                      "auteur":  "Michael Anderson / John Farrow",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours_(film,_1956)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1956,
+                                  "oeuvre":  "Face aux feux du soleil",
+                                  "auteur":  "Isaac Asimov",
+                                  "source":  "https://fr.wikipedia.org/wiki/Face_aux_feux_du_soleil"
+                              }
+                  }
+              ],
+    "10-18":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "symphonie",
+                      "annee":  1904,
+                      "oeuvre":  "Symphonie nº 5 de Mahler",
+                      "auteur":  "Gustav Mahler",
+                      "source":  "https://fr.wikipedia.org/wiki/Symphonie_no_5_de_Mahler",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1904,
+                                  "oeuvre":  "Luxe, calme et volupté",
+                                  "auteur":  "Henri Matisse",
+                                  "source":  "https://fr.wikipedia.org/wiki/Luxe,_calme_et_volupté"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film d\u0027animation",
+                      "annee":  1967,
+                      "oeuvre":  "Le Livre de la jungle",
+                      "auteur":  "Wolfgang Reitherman",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Livre_de_la_jungle_(film,_1967)",
+                      "art":  {
+                                  "type":  "sculpture",
+                                  "annee":  1967,
+                                  "oeuvre":  "Järnpojke",
+                                  "auteur":  "Liss Eriksson",
+                                  "source":  "https://fr.wikipedia.org/wiki/Järnpojke"
+                              }
+                  }
+              ],
+    "10-19":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1845,
+                      "oeuvre":  "Tannhäuser",
+                      "auteur":  "Richard Wagner",
+                      "source":  "https://fr.wikipedia.org/wiki/Tannhäuser_(opéra)",
+                      "art":  {
+                                  "type":  "philosophie",
+                                  "annee":  1845,
+                                  "oeuvre":  "La Situation de la classe ouvrière en Angleterre en 1844",
+                                  "auteur":  "Friedrich Engels",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Situation_de_la_classe_ouvrière_en_Angleterre_en_1844"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1939,
+                      "oeuvre":  "Monsieur Smith au Sénat",
+                      "auteur":  "Frank Capra",
+                      "source":  "https://fr.wikipedia.org/wiki/Monsieur_Smith_au_Sénat",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1939,
+                                  "oeuvre":  "Les Raisins de la colère",
+                                  "auteur":  "John Steinbeck",
+                                  "source":  "https://fr.wikipedia.org/wiki/Les_Raisins_de_la_colère"
+                              }
+                  }
+              ],
+    "10-20":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1842,
+                      "oeuvre":  "Rienzi",
+                      "auteur":  "Richard Wagner",
+                      "source":  "https://fr.wikipedia.org/wiki/Rienzi",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1842,
+                                  "oeuvre":  "Tempête de neige - Bateau à vapeur au large de l\u0027embouchure d\u0027un port",
+                                  "auteur":  "William Turner",
+                                  "source":  "https://fr.wikipedia.org/wiki/Tempête_de_neige_en_mer"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1995,
+                      "oeuvre":  "Dilwale Dulhania Le Jayenge",
+                      "auteur":  "Aditya Chopra",
+                      "source":  "https://fr.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+                      "art":  {
+                                  "type":  "roman",
+                                  "annee":  1995,
+                                  "oeuvre":  "Wicked",
+                                  "auteur":  "Gregory Maguire",
+                                  "source":  "https://fr.wikipedia.org/wiki/Wicked_:_La_Véritable_Histoire_de_la_méchante_sorcière_de_l\u0027Ouest"
+                              }
+                  }
+              ],
+    "10-21":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opérette",
+                      "annee":  1858,
+                      "oeuvre":  "Orphée aux Enfers",
+                      "auteur":  "Jacques Offenbach",
+                      "source":  "https://fr.wikipedia.org/wiki/Orphée_aux_Enfers",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1858,
+                                  "oeuvre":  "La Vallée du repos",
+                                  "auteur":  "John Everett Millais",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Vallée_du_repos"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1964,
+                      "oeuvre":  "My Fair Lady",
+                      "auteur":  "George Cukor",
+                      "source":  "https://fr.wikipedia.org/wiki/My_Fair_Lady_(film)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1964,
+                                  "oeuvre":  "Charlie et la chocolaterie",
+                                  "auteur":  "Roald Dahl",
+                                  "source":  "https://fr.wikipedia.org/wiki/Charlie_et_la_Chocolaterie"
+                              }
+                  }
+              ],
+    "10-22":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1987,
+                      "oeuvre":  "Nixon in China",
+                      "auteur":  "John Adams",
+                      "source":  "https://fr.wikipedia.org/wiki/Nixon_in_China",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1987,
+                                  "oeuvre":  "Trump par Trump",
+                                  "auteur":  "Donald Trump / Tony Schwartz",
+                                  "source":  "https://fr.wikipedia.org/wiki/Trump_par_Trump"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1982,
+                      "oeuvre":  "Rambo",
+                      "auteur":  "Ted Kotcheff",
+                      "source":  "https://fr.wikipedia.org/wiki/Rambo_(film,_1982)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1982,
+                                  "oeuvre":  "La Maison aux esprits",
+                                  "auteur":  "Isabel Allende",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Maison_aux_esprits_(roman)"
+                              }
+                  }
+              ],
+    "10-23":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "concerto",
+                      "annee":  1897,
+                      "oeuvre":  "Concerto pour piano de Scriabine",
+                      "auteur":  "Alexandre Scriabine",
+                      "source":  "https://fr.wikipedia.org/wiki/Concerto_pour_piano_de_Scriabine",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1897,
+                                  "oeuvre":  "Le Baiser",
+                                  "auteur":  "Edvard Munch",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Baiser_(Munch)"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film d\u0027animation",
+                      "annee":  1941,
+                      "oeuvre":  "Dumbo",
+                      "auteur":  "Ben Sharpsteen / Norman Ferguson / Wilfred Jackson / Bill Roberts / Jack Kinney / Samuel Armstrong",
+                      "source":  "https://fr.wikipedia.org/wiki/Dumbo_(film,_1941)",
+                      "art":  {
+                                  "type":  "roman",
+                                  "annee":  1941,
+                                  "oeuvre":  "Alexis Zorba",
+                                  "auteur":  "Níkos Kazantzákis",
+                                  "source":  "https://fr.wikipedia.org/wiki/Alexis_Zorba"
+                              }
+                  }
+              ],
+    "10-24":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1737,
+                      "oeuvre":  "Castor et Pollux",
+                      "auteur":  "Jean-Philippe Rameau",
+                      "source":  "https://fr.wikipedia.org/wiki/Castor_et_Pollux_(tragédie_lyrique)",
+                      "art":  null
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1962,
+                      "oeuvre":  "Un crime dans la tête",
+                      "auteur":  "John Frankenheimer",
+                      "source":  "https://fr.wikipedia.org/wiki/Un_crime_dans_la_tête_(film,_1962)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1962,
+                                  "oeuvre":  "Le Maître du Haut Château",
+                                  "auteur":  "Philip K. Dick",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Maître_du_Haut_Château"
+                              }
+                  }
+              ],
+    "10-25":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "concerto",
+                      "annee":  1875,
+                      "oeuvre":  "Concerto pour piano nº 1 de Tchaïkovski",
+                      "auteur":  "Piotr Ilitch Tchaïkovski",
+                      "source":  "https://fr.wikipedia.org/wiki/Concerto_pour_piano_no_1_de_Tchaïkovski",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1875,
+                                  "oeuvre":  "Les Raboteurs de parquet",
+                                  "auteur":  "Gustave Caillebotte",
+                                  "source":  "https://fr.wikipedia.org/wiki/Raboteurs_de_parquet"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1978,
+                      "oeuvre":  "Halloween : La Nuit des masques",
+                      "auteur":  "John Carpenter",
+                      "source":  "https://fr.wikipedia.org/wiki/Halloween_:_La_Nuit_des_masques",
+                      "art":  null
+                  }
+              ],
+    "10-26":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1811,
+                      "oeuvre":  "L\u0027equivoco stravagante",
+                      "auteur":  "Gioachino Rossini",
+                      "source":  "https://fr.wikipedia.org/wiki/L\u0027equivoco_stravagante",
+                      "art":  {
+                                  "type":  "roman",
+                                  "annee":  1811,
+                                  "oeuvre":  "Raison et Sentiments",
+                                  "auteur":  "Jane Austen",
+                                  "source":  "https://fr.wikipedia.org/wiki/Raison_et_Sentiments"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1984,
+                      "oeuvre":  "Terminator",
+                      "auteur":  "James Cameron",
+                      "source":  "https://fr.wikipedia.org/wiki/Terminator",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1984,
+                                  "oeuvre":  "Les Hérétiques de Dune",
+                                  "auteur":  "Frank Herbert",
+                                  "source":  "https://fr.wikipedia.org/wiki/Les_Hérétiques_de_Dune"
+                              }
+                  }
+              ],
+    "10-27":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1827,
+                      "oeuvre":  "Il pirata",
+                      "auteur":  "Vincenzo Bellini",
+                      "source":  "https://fr.wikipedia.org/wiki/Il_pirata",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1827,
+                                  "oeuvre":  "La Mort de Sardanapale",
+                                  "auteur":  "Eugène Delacroix",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Mort_de_Sardanapale"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1955,
+                      "oeuvre":  "La Fureur de vivre",
+                      "auteur":  "Nicholas Ray",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Fureur_de_vivre",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1955,
+                                  "oeuvre":  "Le Neveu du magicien",
+                                  "auteur":  "C. S. Lewis",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Neveu_du_magicien"
+                              }
+                  }
+              ],
+    "10-28":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "symphonie",
+                      "annee":  1893,
+                      "oeuvre":  "Symphonie nº 6 de Tchaïkovski",
+                      "auteur":  "Piotr Ilitch Tchaïkovski",
+                      "source":  "https://fr.wikipedia.org/wiki/Symphonie_no_6_de_Tchaïkovski",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1893,
+                                  "oeuvre":  "Le Péché",
+                                  "auteur":  "Franz von Stuck",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Péché_(von_Stuck)"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1941,
+                      "oeuvre":  "Qu\u0027elle était verte ma vallée",
+                      "auteur":  "John Ford",
+                      "source":  "https://fr.wikipedia.org/wiki/Qu\u0027elle_était_verte_ma_vallée",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1941,
+                                  "oeuvre":  "Les Vacances d\u0027Hercule Poirot",
+                                  "auteur":  "Agatha Christie",
+                                  "source":  "https://fr.wikipedia.org/wiki/Les_Vacances_d\u0027Hercule_Poirot"
+                              }
+                  }
+              ],
+    "10-29":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1787,
+                      "oeuvre":  "Don Giovanni",
+                      "auteur":  "Wolfgang Amadeus Mozart",
+                      "source":  "https://fr.wikipedia.org/wiki/Don_Giovanni",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1787,
+                                  "oeuvre":  "La Mort de Socrate",
+                                  "auteur":  "Jacques-Louis David",
+                                  "source":  "https://fr.wikipedia.org/wiki/La_Mort_de_Socrate_(David)"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1963,
+                      "oeuvre":  "Le Mépris",
+                      "auteur":  "Jean-Luc Godard",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Mépris_(film)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1963,
+                                  "oeuvre":  "Le Berceau du chat",
+                                  "auteur":  "Kurt Vonnegut",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Berceau_du_chat"
+                              }
+                  }
+              ],
+    "10-30":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "symphonie",
+                      "annee":  1957,
+                      "oeuvre":  "Symphonie nº 11 de Chostakovitch",
+                      "auteur":  "Dmitri Chostakovitch",
+                      "source":  "https://fr.wikipedia.org/wiki/Symphonie_no_11_de_Chostakovitch",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1957,
+                                  "oeuvre":  "Le Vin de l\u0027été",
+                                  "auteur":  "Ray Bradbury",
+                                  "source":  "https://fr.wikipedia.org/wiki/Le_Vin_de_l\u0027été"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1968,
+                      "oeuvre":  "Le Lion en hiver",
+                      "auteur":  "Anthony Harvey",
+                      "source":  "https://fr.wikipedia.org/wiki/Le_Lion_en_hiver",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1968,
+                                  "oeuvre":  "Mon petit doigt m\u0027a dit",
+                                  "auteur":  "Agatha Christie",
+                                  "source":  "https://fr.wikipedia.org/wiki/Mon_petit_doigt_m\u0027a_dit_(roman)"
+                              }
+                  }
+              ],
+    "10-31":  [
+                  {
+                      "domaine":  "musique",
+                      "type":  "opéra",
+                      "annee":  1891,
+                      "oeuvre":  "L\u0027amico Fritz",
+                      "auteur":  "Pietro Mascagni",
+                      "source":  "https://fr.wikipedia.org/wiki/L\u0027amico_Fritz",
+                      "art":  {
+                                  "type":  "tableau",
+                                  "annee":  1891,
+                                  "oeuvre":  "Circé présentant la coupe à Ulysse",
+                                  "auteur":  "John William Waterhouse",
+                                  "source":  "https://fr.wikipedia.org/wiki/Circé_offrant_la_coupe_à_Ulysse"
+                              }
+                  },
+                  {
+                      "domaine":  "cinéma",
+                      "type":  "film",
+                      "annee":  1953,
+                      "oeuvre":  "La Porte de l\u0027enfer",
+                      "auteur":  "Teinosuke Kinugasa",
+                      "source":  "https://fr.wikipedia.org/wiki/La_Porte_de_l\u0027enfer_(film)",
+                      "art":  {
+                                  "type":  "littérature",
+                                  "annee":  1953,
+                                  "oeuvre":  "Espions, faites vos jeux",
+                                  "auteur":  "Ian Fleming",
+                                  "source":  "https://fr.wikipedia.org/wiki/Casino_Royale_(roman)"
+                              }
+                  }
+              ],
     "12-01":  [
                   {
                       "domaine":  "musique",
